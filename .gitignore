@@ -3,3 +3,7 @@ dist
 .env
 .env.local
 *.log
+.backup/
+~$*.pptx
+Presentation-EV-Tunisia.md
+prompt-presentation-10-slides.md
